@@ -1,8 +1,8 @@
-# YOIN
+# YOIN Media Saver
 
 Save video and music from Instagram and YouTube with one link.
 
-![YOIN: an Instagram reel ready to save as video and MP3](images/1.webp)
+![YOIN Media Saver: an Instagram reel ready to save as video and MP3](images/1.webp)
 
 - Takes reels and video posts from Instagram, videos and music from YouTube.
 - Music in MP3, M4A, FLAC or WAV, with cover and tags.
@@ -18,13 +18,13 @@ Copy a link and the app picks it up by itself. A reel can be saved as a video an
 
 Resolution, frame rate and codec in plain words, with a note on what will play where.
 
-![YOIN: a 4K video at 34 percent](images/2.webp)
+![YOIN Media Saver: a 4K video at 34 percent](images/2.webp)
 
 ## Done, and easy to find
 
 Open the file, show it in Finder or go for the next one.
 
-![YOIN: a finished download](images/3.webp)
+![YOIN Media Saver: a finished download](images/3.webp)
 
 ---
 
