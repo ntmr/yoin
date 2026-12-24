@@ -2,7 +2,7 @@
 
 Save video and music from Instagram and YouTube with one link.
 
-![Media Saver: a music track ready to download](images/1.webp)
+![Media Saver: an Instagram reel ready to save as video and MP3](images/1.webp)
 
 - Takes reels and video posts from Instagram, videos and music from YouTube.
 - Music in MP3, M4A, FLAC or WAV, with cover and tags.
@@ -12,7 +12,7 @@ Save video and music from Instagram and YouTube with one link.
 
 ## One window, one button
 
-Copy a link and the app picks it up by itself. Then choose music or video.
+Copy a link and the app picks it up by itself. A reel can be saved as a video and a separate MP3 in one go.
 
 ## 4K when it matters
 
